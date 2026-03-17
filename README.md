@@ -19,3 +19,5 @@
 🎯 Objective
 
   To convert raw data into meaningful insights for better decision-making.
+
+https://kommodo.ai/i/YyaVLZaVDpQkBdVnRkHO
