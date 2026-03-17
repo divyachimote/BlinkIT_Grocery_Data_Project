@@ -1,21 +1,21 @@
 🛒 BlinkIT Grocery Data Analysis
 
-Analyzed BlinkIT grocery dataset using Microsoft Excel to uncover insights on sales performance, product categories, and customer ratings.
+  Analyzed BlinkIT grocery dataset using Microsoft Excel to uncover insights on sales performance, product categories, and customer ratings.
 
 📊 Key Highlights
 
-Total Sales Analysis
+  Total Sales Analysis
 
-Category-wise Performance
+  Category-wise Performance
 
-Customer Rating Insights
+  Customer Rating Insights
 
-Sales Trends
+  Sales Trends
 
 🧰 Tools Used
 
-Microsoft Excel (Pivot Tables, Charts, Formulas)
+  Microsoft Excel (Pivot Tables, Charts, Formulas)
 
 🎯 Objective
 
-To convert raw data into meaningful insights for better decision-making.
+  To convert raw data into meaningful insights for better decision-making.
